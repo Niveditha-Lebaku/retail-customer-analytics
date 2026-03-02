@@ -4,6 +4,12 @@
 
 ---
 
+## Dashboard Preview
+
+![Retail Sales Dashboard](images/retail_dashboard.png)
+
+---
+
 ## 1. Project Overview
 
 This project analyzes online retail transaction data to understand sales patterns, customer behavior, and business performance. It uses Python for data preparation, SQL for analysis, and Power BI for visualization.
