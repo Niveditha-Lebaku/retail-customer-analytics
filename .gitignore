@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data (optional - remove if you want to commit sample data)
+# data/*.xlsx
+# data/*.csv
+
+# Database
+*.db
+
+# Power BI
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
